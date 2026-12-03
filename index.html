@@ -495,13 +495,18 @@ section{padding:104px 0}
 
 /* ebook lead */
 #ebook .eb{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:56px;align-items:center}
-#ebook .eb-cover img{width:100%;height:auto;border-radius:6px;box-shadow:0 30px 60px rgba(0,0,0,.45)}
+#ebook .eb-cover{position:relative;overflow:hidden;isolation:isolate;padding:34px;border-radius:20px;background:var(--paper);box-shadow:0 34px 70px rgba(0,0,0,.5)}
+#ebook .eb-cover::before,#ebook .eb-cover::after{content:"";position:absolute;z-index:-1;width:150%;aspect-ratio:1.6;background:url(assets/grafismo-placa.webp) no-repeat center/contain;pointer-events:none}
+#ebook .eb-cover::before{top:0;right:0}
+#ebook .eb-cover::after{bottom:0;left:0;transform:rotate(180deg)}
+#ebook .eb-cover img{display:block;width:100%;height:auto;border-radius:6px;box-shadow:0 18px 36px rgba(15,43,42,.45),0 3px 8px rgba(15,43,42,.3)}
+@media(max-width:700px){#ebook .eb-cover{padding:22px}}
 #ebook h2{color:#fff}#ebook .eb-txt p{color:#C9D9D7}
 #ebook .eb-list{list-style:none;padding:0;margin:0 0 22px;display:grid;gap:8px;color:#E4EEEC}
 #ebook .eb-list li{padding-left:22px;position:relative}
 #ebook .eb-list li::before{content:"";position:absolute;left:0;top:.6em;width:8px;height:8px;border-radius:50%;background:var(--gold-bright)}
 #ebook form.card{padding:26px;background:#fff;color:var(--ink)}
-#ebook form.card h3{margin:0 0 14px}
+#ebook form.card h3{margin:0 0 14px;color:var(--green-deep)}
 #ebook .fields{grid-template-columns:1fr}
 #ebook .eb-ok{display:none;margin-top:16px}
 #ebook .eb-ok.show{display:block}
