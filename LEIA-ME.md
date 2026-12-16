@@ -13,7 +13,7 @@ Pasta `assets/` com imagens, logos, favicon e imagem de compartilhamento.
 
 ## SEO já incluído
 - `<title>` e meta description otimizados, canonical, robots, theme-color.
-- Open Graph e Twitter Card (imagem 1200x630 em `assets/og-image.jpg`).
+- Open Graph e Twitter Card (imagem 1200x630 em `assets/og-image-v2.jpg`).
 - Dados estruturados (JSON-LD): WebSite, LegalService/ProfessionalService, Person e FAQPage (gerado das mesmas perguntas visíveis na página).
 - Hierarquia H1 > H2 > H3, HTML semântico, `alt` em todas as imagens, links âncora.
 - Imagens com tamanho declarado, `loading="lazy"` e preload da imagem principal (assets/biblioteca.jpg).
