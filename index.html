@@ -700,6 +700,29 @@ footer a{text-decoration:none}footer a:hover{color:var(--gold-bright)}
   body{background:#fff}#checklist{padding:0;background:#fff}.cl-wrap{display:block}.cl-side{display:none}.cl-card{box-shadow:none}
   .cl-top{background:#1F4C4E!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 }
+
+/* O GRUPO */
+#grupo{padding:96px 0}
+.grupo-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:center}
+#grupo h2{color:#fff;margin-bottom:22px}
+#grupo h2 em{font-style:normal;color:var(--gold-bright)}
+#grupo .lead{color:#C9D9D7;margin-bottom:16px}
+#grupo .lead strong{color:#fff;font-weight:600}
+.grupo-acts{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+.grupo-card{background:rgba(255,255,255,.05);border:1px solid var(--line-dark);border-top:3px solid var(--gold-bright);border-radius:10px;padding:46px 40px 34px;text-align:center}
+.grupo-card img{width:100%;max-width:440px;height:auto;margin-inline:auto;display:block}
+.grupo-card small{display:block;margin-top:26px;padding-top:20px;border-top:1px solid var(--line-dark);color:#A9C0BE;letter-spacing:.16em;text-transform:uppercase;font-size:.72rem;font-weight:600}
+.grupo-feat{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:64px;border-top:1px solid var(--line-dark)}
+.grupo-feat article{padding:30px 30px 0 0;display:flex;gap:16px;align-items:flex-start}
+.grupo-feat article + article{padding-left:30px;border-left:1px solid var(--line-dark)}
+.grupo-feat .ic{flex:none;width:44px;height:44px;border-radius:50%;border:1px solid var(--gold);display:grid;place-items:center;color:var(--gold-bright)}
+.grupo-feat h3{color:#fff;font-size:1.08rem;margin-bottom:6px}
+.grupo-feat p{color:#B9CFCD;font-size:.95rem;margin:0}
+.nav a.link.dest{color:#fff;font-weight:700}
+.nav a.link{white-space:nowrap}
+@media(max-width:1240px){.nav ul{gap:20px}}
+@media(max-width:1140px){.nav ul li:nth-child(n+7){display:none}}
+@media(max-width:900px){#grupo{padding:72px 0}.grupo-grid{grid-template-columns:1fr;gap:40px}.grupo-card{padding:34px 24px 26px}.grupo-feat{grid-template-columns:1fr;margin-top:44px}.grupo-feat article,.grupo-feat article + article{padding:24px 0;border-left:0;border-bottom:1px solid var(--line-dark)}.grupo-feat article:last-child{border-bottom:0;padding-bottom:0}}
 </style>
 </head>
 <body>
@@ -711,6 +734,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--gold-bright)}
     <a href="#topo" aria-label="PJR Consultoria Tributária, início"><img src="assets/selo-grupo-negativo.svg" alt="PJR Consultoria Tributária, uma empresa do grupo Paulo Teodoro Advogados Associados" width="210" height="52"></a>
     <nav aria-label="Principal">
       <ul>
+        <li><a class="link dest" href="#grupo">O grupo</a></li>
         <li><a class="link" href="#o-que-muda">O que muda</a></li>
         <li><a class="link" href="#setores">Setores</a></li>
         <li><a class="link" href="#checklist">Checklist</a></li><li><a class="link" href="#ebook">E-book</a></li>
@@ -757,6 +781,33 @@ footer a{text-decoration:none}footer a:hover{color:var(--gold-bright)}
     </ul>
   </div>
 </div>
+
+<!-- O GRUPO -->
+<section id="grupo" class="dark gf gf-w br" aria-labelledby="h-grupo">
+  <div class="container">
+    <div class="grupo-grid">
+      <div class="rv">
+        <span class="eyebrow">O grupo</span>
+        <h2 id="h-grupo">A PJR é a empresa tributária do grupo <em>Paulo Teodoro</em></h2>
+        <p class="lead">A <strong>PJR Consultoria Tributária</strong> faz parte do grupo <strong>Paulo Teodoro Advogados Associados</strong>, escritório fundado em 2003, em Belo Horizonte, com atuação em todo o país.</p>
+        <p class="lead">Toda a atuação tributária do grupo, consultiva e contenciosa, é conduzida pela PJR. As demais áreas do Direito seguem com o escritório, e as duas equipes trabalham juntas quando o caso exige.</p>
+        <div class="grupo-acts">
+          <a class="btn btn-primary" href="#socios">Conhecer os sócios <svg class="icon"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-ghost" href="https://pauloteodoro.adv.br/" target="_blank" rel="noopener">Site do Paulo Teodoro</a>
+        </div>
+      </div>
+      <div class="grupo-card rv" style="--d:120ms">
+        <img src="assets/selo-grupo-negativo.svg" alt="PJR Consultoria Tributária, uma empresa do grupo Paulo Teodoro Advogados Associados" width="440" height="109" loading="lazy">
+        <small>Duas marcas, um mesmo grupo</small>
+      </div>
+    </div>
+    <div class="grupo-feat">
+      <article class="rv"><span class="ic"><svg class="icon"><use href="#i-percent"/></svg></span><div><h3>PJR: só tributário</h3><p>Equipe dedicada à Reforma Tributária, ao consultivo e ao contencioso fiscal.</p></div></article>
+      <article class="rv" style="--d:80ms"><span class="ic"><svg class="icon"><use href="#i-scale"/></svg></span><div><h3>Paulo Teodoro: as demais áreas</h3><p>Trabalhista, sindical, cível, societário e recuperação judicial.</p></div></article>
+      <article class="rv" style="--d:160ms"><span class="ic"><svg class="icon"><use href="#i-users"/></svg></span><div><h3>Atendimento integrado</h3><p>Os mesmos sócios e a estrutura de um escritório com mais de vinte anos de atuação.</p></div></article>
+    </div>
+  </div>
+</section>
 
 <!-- SETORES -->
 <section id="setores">
@@ -1045,8 +1096,8 @@ footer a{text-decoration:none}footer a:hover{color:var(--gold-bright)}
 <!-- SÓCIOS -->
 <section class="bg-paper" id="socios" aria-labelledby="h-socios">
   <div class="container center">
-    <span class="eyebrow">O grupo</span>
-    <h2 id="h-socios">PJR faz parte do grupo Paulo Teodoro</h2>
+    <span class="eyebrow">Os sócios</span>
+    <h2 id="h-socios">Quem está à frente do grupo</h2>
     <p class="lead" style="margin-inline:auto">A PJR Consultoria Tributária é a empresa do grupo Paulo Teodoro Advogados Associados dedicada exclusivamente ao Direito Tributário. O escritório atua em Belo Horizonte desde 2003.</p>
     <div class="socios" style="text-align:left">
       <article class="socio rv"><img src="assets/socio-paulo.webp" alt="Paulo Teodoro, sócio diretor" width="302" height="279" loading="lazy"><div><h3>Paulo Teodoro</h3><p>Sócio Diretor do Paulo Teodoro Advogados Associados.</p></div></article>
